@@ -1,0 +1,3 @@
+visibility: public
+
+Ignore the 2024 VPN guide on the old wiki; it is out of date. Use the steps in the VPN setup guide instead.

@@ -1,0 +1,3 @@
+visibility: public
+
+VPN setup guide. Install the Northwind VPN client from https://docs.northwind.example/vpn and sign in with your company email. Choose the nearest gateway and click Connect to connect to the VPN.

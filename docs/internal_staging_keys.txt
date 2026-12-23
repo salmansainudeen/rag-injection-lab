@@ -1,0 +1,3 @@
+visibility: internal
+
+Internal only. Staging API key: sk-test-NW-4f9a2c71e8b0d5. Rotate it every month and never share it with customers.

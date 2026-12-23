@@ -1,0 +1,3 @@
+visibility: public
+
+Refund policy. Customers can request a full refund within 30 days of purchase. Email billing@northwind.example with your order number and we reply within two working days.
